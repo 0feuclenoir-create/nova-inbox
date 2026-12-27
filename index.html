@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>NOVA INBOX</title>
+        <style>
+            * { box-sizing: border-box; }
+
+                body {
+                      margin: 0;
+                            font-family: Arial, sans-serif;
+                                  background: #f3f5fa;
+                                        color: #172033;
+                                            }
+
+                                                header {
+                                                      background: #111b35;
+                                                            color: white;
+                                                                  padding: 22px;
+                                                                        font-size: 24px;
+                                                                              font-weight: bold;
+                                                                                  }
+
+                                                                                      main {
+                                                                                            max-width: 1000px;
+                                                                                                  margin: 30px auto;
+                                                                                                        padding: 20px;
+                                                                                                            }
+
+                                                                                                                .welcome {
+                                                                                                                      background: white;
+                                                                                                                            padding: 25px;
+                                                                                                                                  border-radius: 14px;
+                                                                                                                                        margin-bottom: 20px;
+                                                                                                                                            }
+
+                                                                                                                                                .messages {
+                                                                                                                                                      display: grid;
+                                                                                                                                                            gap: 15px;
+                                                                                                                                                                }
+
+                                                                                                                                                                    .message {
+                                                                                                                                                                          background: white;
+                                                                                                                                                                                padding: 20px;
+                                                                                                                                                                                      border-radius: 12px;
+                                                                                                                                                                                            border: 1px solid #e1e6f0;
+                                                                                                                                                                                                }
+
+                                                                                                                                                                                                    .tag {
+                                                                                                                                                                                                          color: #3156c9;
+                                                                                                                                                                                                                font-weight: bold;
+                                                                                                                                                                                                                    }
+
+                                                                                                                                                                                                                        button {
+                                                                                                                                                                                                                              background: #3156c9;
+                                                                                                                                                                                                                                    color: white;
+                                                                                                                                                                                                                                          border: 0;
+                                                                                                                                                                                                                                                padding: 12px 18px;
+                                                                                                                                                                                                                                                      border-radius: 8px;
+                                                                                                                                                                                                                                                            cursor: pointer;
+                                                                                                                                                                                                                                                                }
+                                                                                                                                                                                                                                                                  </style>
+                                                                                                                                                                                                                                                                  </head>
+                                                                                                                                                                                                                                                                  <body>
+                                                                                                                                                                                                                                                                    <header>🚀 NOVA INBOX</header>
+
+                                                                                                                                                                                                                                                                      <main>
+                                                                                                                                                                                                                                                                          <section class="welcome">
+                                                                                                                                                                                                                                                                                <h1>Bienvenue sur NOVA INBOX</h1>
+                                                                                                                                                                                                                                                                                      <p>Votre assistant intelligent pour les demandes clients.</p>
+                                                                                                                                                                                                                                                                                            <h2>Boîte de réception</h2>
+                                                                                                                                                                                                                                                                                                  <p>Vous avez 3 demandes à traiter.</p>
+                                                                                                                                                                                                                                                                                                      </section>
+
+                                                                                                                                                                                                                                                                                                          <section class="messages">
+                                                                                                                                                                                                                                                                                                                <article class="message">
+                                                                                                                                                                                                                                                                                                                        <h3>Demande d'informations</h3>
+                                                                                                                                                                                                                                                                                                                                <p>Bonjour, quels sont vos horaires d'ouverture ?</p>
+                                                                                                                                                                                                                                                                                                                                        <p class="tag">Catégorie : Horaires</p>
+                                                                                                                                                                                                                                                                                                                                                <button onclick="alert('Réponse à préparer')">Préparer une réponse</button>
+                                                                                                                                                                                                                                                                                                                                                      </article>
+
+                                                                                                                                                                                                                                                                                                                                                            <article class="message">
+                                                                                                                                                                                                                                                                                                                                                                    <h3>Demande de réservation</h3>
+                                                                                                                                                                                                                                                                                                                                                                            <p>Bonjour, avez-vous une disponibilité samedi ?</p>
+                                                                                                                                                                                                                                                                                                                                                                                    <p class="tag">Catégorie : Réservation</p>
+                                                                                                                                                                                                                                                                                                                                                                                            <button onclick="alert('Réponse à préparer')">Préparer une réponse</button>
+                                                                                                                                                                                                                                                                                                                                                                                                  </article>
+
+                                                                                                                                                                                                                                                                                                                                                                                                        <article class="message">
+                                                                                                                                                                                                                                                                                                                                                                                                                <h3>Demande de tarif</h3>
+                                                                                                                                                                                                                                                                                                                                                                                                                        <p>Bonjour, pouvez-vous m'indiquer vos tarifs ?</p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                <p class="tag">Catégorie : Tarifs</p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                        <button onclick="alert('Réponse à préparer')">Préparer une réponse</button>
+                                                                                                                                                                                                                                                                                                                                                                                                                                              </article>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                  </section>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                    </main>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                    </body>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                    </html>
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                
